@@ -1,3 +1,47 @@
+# =========================
+# Secrets & Environment
+# =========================
 .env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# =========================
+# Python Bytecode & Caches
+# =========================
 __pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+dist/
+*.egg-info/
+
+# =========================
+# Virtual Environments
+# =========================
+.venv/
+venv/
+env/
+
+# =========================
+# Data & Generated Outputs
+# =========================
+*.sqlite3
+*.db
+*.csv
+*.parquet
 *.json
+!config/sample_ticket.json  # Keep a sample if needed
+logs/
+generated_tickets/
+
+# =========================
+# IDE & OS Files
+# =========================
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
