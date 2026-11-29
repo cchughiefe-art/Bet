@@ -1,5 +1,3 @@
-__pycache__/
-*.pyc
 .env
-predictor_model.pkl
-*.log
+__pycache__/
+*.json
